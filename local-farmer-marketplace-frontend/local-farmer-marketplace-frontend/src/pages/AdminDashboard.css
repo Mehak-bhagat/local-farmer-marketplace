@@ -1,0 +1,14 @@
+.admin-page {
+    padding: 40px;
+    text-align: center;
+}
+
+.admin-page h1 {
+    color: #2e7d32;
+    margin-bottom: 20px;
+}
+
+.admin-page p {
+    font-size: 18px;
+    color: #555;
+}

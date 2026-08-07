@@ -1,0 +1,117 @@
+.featured{
+
+    padding:60px;
+
+    background:#f5fff5;
+
+}
+
+.featured h1{
+
+    text-align:center;
+
+    color:#2e7d32;
+
+    margin-bottom:40px;
+
+}
+
+.featured-products{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    width:280px;
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.card h3{
+
+    margin:15px;
+
+}
+
+.card p{
+
+    margin:15px;
+
+    color:green;
+
+    font-size:18px;
+
+}
+
+.about{
+
+    padding:60px;
+
+    text-align:center;
+
+}
+
+.about h1{
+
+    color:#2e7d32;
+
+    margin-bottom:40px;
+
+}
+
+.about-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+}
+
+.about-box div{
+
+    width:280px;
+
+    background:#e8f5e9;
+
+    padding:30px;
+
+    border-radius:15px;
+
+}

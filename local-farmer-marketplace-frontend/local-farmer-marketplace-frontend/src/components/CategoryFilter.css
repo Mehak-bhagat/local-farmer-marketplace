@@ -1,0 +1,35 @@
+.category-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-bottom:40px;
+
+}
+
+.category-container select{
+
+    width:250px;
+
+    padding:12px;
+
+    font-size:16px;
+
+    border-radius:10px;
+
+    border:2px solid #2e7d32;
+
+    outline:none;
+
+    cursor:pointer;
+
+    background:white;
+
+}
+
+.category-container select:hover{
+
+    border-color:#1b5e20;
+
+}

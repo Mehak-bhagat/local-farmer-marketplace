@@ -1,0 +1,64 @@
+.checkout-page{
+
+    width:500px;
+
+    margin:40px auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.checkout-page h1{
+
+    text-align:center;
+
+    color:#2e7d32;
+
+}
+
+.checkout-page input,
+.checkout-page textarea{
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+}
+
+.checkout-page textarea{
+
+    height:100px;
+
+}
+
+.checkout-page button{
+
+    padding:15px;
+
+    background:#2e7d32;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+.checkout-page button:hover{
+
+    background:#1b5e20;
+
+}
